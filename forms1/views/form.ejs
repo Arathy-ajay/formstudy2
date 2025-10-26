@@ -1,0 +1,28 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Registration for books</h1>
+    <form action="/createBook" method="post">
+        <label for="name"></label><br>
+        <input type="text" id="name" name="name" placeholder="Enter book name"><br><br>
+        <label for="email"></label>
+        <input type="email" id="email" name="email" placeholder="Enter email"><br><br>
+        <label for="password"></label>
+        <input type="password" id="password" name="password" placeholder="Enter password"><br><br>
+        <input type="submit" value="Submit">
+
+       
+    </form>
+    <% if (errors && errors.length > 0) { %>
+        <ul>
+            <% errors.forEach(function(error) { %>
+                <li><%= error.msg %></li>
+            <% }); %>
+        </ul>
+    <% } %>
+</body>
+</html>
